@@ -1,0 +1,16 @@
+if SHIELD_N1GHTC0RD_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "N1GHTC0RD"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_N1GHTC0RD_LEFT || SHIELD_N1GHTC0RD_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif
