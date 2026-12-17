@@ -18,6 +18,7 @@
 
                 &kp SPACE    &kp TAB
                 &kp ENTER   &kp BSPC
+            >;
         };
     };
 };
